@@ -1,0 +1,73 @@
+PS JavaBootcampExercisesWithLabs\Java Bootcamp-Day10-Project 1> git init 
+Initialized empty Git repository in C:/Users/DELL/Desktop/JavaBootcampExercisesWithLabs/Java Bootcamp-Day10-Project 1/.git/
+PS JavaBootcampExercisesWithLabs\Java Bootcamp-Day10-Project 1> git add .
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/Main.java', LF will be replaced by CRLF the next time Git touches it
+PS JavaBootcampExercisesWithLabs\Java Bootcamp-Day10-Project 1> git commit -m "create new project with main branch"
+[master (root-commit) 59c44f6] create new project with main branch
+ 7 files changed, 207 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .idea/.gitignore
+ create mode 100644 .idea/misc.xml
+ create mode 100644 .idea/modules.xml
+ create mode 100644 Java Bootcamp-Day10-Project 1.iml
+ create mode 100644 src/Main.java
+ create mode 100644 src/Test.java
+PS Java Bootcamp-Day10-Project 1> git branch -M main
+PS Java Bootcamp-Day10-Project 1> git remote add origin https://github.com/abdulwahabalsubit/Java-Bootcamp-Day10-Project1.git
+PS Java Bootcamp-Day10-Project 1> git push -u origin main
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (11/11), done.
+Writing objects: 100% (11/11), 2.75 KiB | 122.00 KiB/s, done.
+Total 11 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/abdulwahabalsubit/Java-Bootcamp-Day10-Project1.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+PS Java Bootcamp-Day10-Project 1> git branch
+* main
+PS Java Bootcamp-Day10-Project 1> git branch non-main
+PS Java Bootcamp-Day10-Project 1> git branch
+* main
+  non-main
+PS Java Bootcamp-Day10-Project 1> git checkout non-main
+M       src/Main.java
+Switched to branch 'non-main'
+PS Java Bootcamp-Day10-Project 1> git branch
+  main
+* non-main
+
+
+
+PS Java Bootcamp-Day10-Project 1\src> git add .
+warning: in the working copy of 'src/Main.java', LF will be replaced by CRLF the next time Git touches it
+
+PS Java Bootcamp-Day10-Project 1\src> git commit -m "edit main.java to add extra credit"
+[non-main 5630ad8] edit main.java to add extra credit
+ 2 files changed, 125 insertions(+), 68 deletions(-)
+ delete mode 100644 src/Test.java
+
+PS Java Bootcamp-Day10-Project 1\src> git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+PS Java Bootcamp-Day10-Project 1\src> git merge non-main
+Updating 59c44f6..5630ad8
+Fast-forward
+ src/Main.java | 188 ++++++++++++++++++++++++++++++++++++++--------------------
+ src/Test.java |   5 --
+ 2 files changed, 125 insertions(+), 68 deletions(-)
+ delete mode 100644 src/Test.java
+
+PS Java Bootcamp-Day10-Project 1\src> git push
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.26 KiB | 117.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/abdulwahabalsubit/Java-Bootcamp-Day10-Project1.git
+   59c44f6..5630ad8  main -> main

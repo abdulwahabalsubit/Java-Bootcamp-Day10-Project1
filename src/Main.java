@@ -71,7 +71,7 @@ void main() {
             if (!gamefinsh || howWin) {
                 resetGame(ticTacToeGame, iSize, jSize);
                 human = true;
-                if (round != 3)
+                if (round == 3 )
                     System.out.println("new round!!");
                 break;
             }
