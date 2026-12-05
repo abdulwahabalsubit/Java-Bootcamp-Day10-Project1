@@ -1,9 +1,9 @@
-PS JavaBootcampExercisesWithLabs\Java Bootcamp-Day10-Project 1> git init 
-Initialized empty Git repository in C:/Users/DELL/Desktop/JavaBootcampExercisesWithLabs/Java Bootcamp-Day10-Project 1/.git/
-PS JavaBootcampExercisesWithLabs\Java Bootcamp-Day10-Project 1> git add .
+PS Java Bootcamp-Day10-Project 1> git init 
+Initialized empty Git repository in Java Bootcamp-Day10-Project 1/.git/
+PS Java Bootcamp-Day10-Project 1> git add .
 warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'src/Main.java', LF will be replaced by CRLF the next time Git touches it
-PS JavaBootcampExercisesWithLabs\Java Bootcamp-Day10-Project 1> git commit -m "create new project with main branch"
+PS Java Bootcamp-Day10-Project 1> git commit -m "create new project with main branch"
 [master (root-commit) 59c44f6] create new project with main branch
  7 files changed, 207 insertions(+)
  create mode 100644 .gitignore
