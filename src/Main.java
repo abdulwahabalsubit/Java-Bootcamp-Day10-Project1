@@ -3,7 +3,6 @@
 void main() {
 
     Scanner input = new Scanner(System.in);
-//        char ticTacToeGame[][] = new char[3][3];
     char ticTacToeGame[][] = {{' ', ' ', ' '}, {' ', ' ', ' '}, {' ', ' ', ' '}};
 
     int round;
