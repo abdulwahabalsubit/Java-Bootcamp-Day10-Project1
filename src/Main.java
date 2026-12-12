@@ -6,12 +6,9 @@ void main() {
 //        char ticTacToeGame[][] = new char[3][3];
     char ticTacToeGame[][] = {{' ', ' ', ' '}, {' ', ' ', ' '}, {' ', ' ', ' '}};
 
-    boolean gameIsRun = true;
-    int round = 0;
+    int round;
     int iSize = 3;
     int jSize = 3;
-    int totalX = 0;
-    int totalO = 0;
     int XWin = 0;
     int OWin = 0;
     boolean human = true;
@@ -66,15 +63,14 @@ void main() {
             if (!gamefinsh || howWin) {
                 resetGame(ticTacToeGame, iSize, jSize);
                 human = true;
-                if (round > 1) {
+                if (round > 1)
                     System.out.println("new round!!");
-                    break;
-                }
+                break;
+
             }
         }
     }
 }
-
 
 public void displayGameBoard(char ticTacToe[][], int iSize, int jSize) {
     for (int i = 0; i < iSize; i++) {
