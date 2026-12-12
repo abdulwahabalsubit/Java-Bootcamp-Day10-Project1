@@ -4,7 +4,6 @@ void main() {
 
     Scanner input = new Scanner(System.in);
     char ticTacToeGame[][] = {{' ', ' ', ' '}, {' ', ' ', ' '}, {' ', ' ', ' '}};
-
     int round;
     int iSize = 3;
     int jSize = 3;
