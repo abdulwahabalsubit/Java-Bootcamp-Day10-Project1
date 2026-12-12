@@ -11,9 +11,9 @@ void main() {
     int OWin = 0;
     boolean human = true;
     boolean poiotionUsed;
-    boolean tryAgin = true;
+    boolean tryAgin;
     boolean gamefinsh = true;
-    boolean howWin = false;
+    boolean howWin;
     int indxRow;
     int indxCol;
     System.out.print("How many round you want play enter [1] or [3]: ");
