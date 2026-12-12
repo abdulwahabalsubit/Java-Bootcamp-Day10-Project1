@@ -128,7 +128,6 @@ public boolean checkHowWinOld(char ticTacToe[][], int iSize, int jSize) {
     return playerWin;
 }
 
-
 public boolean checkHowWin(char ticTacToe[][], int round, int XWin, int OWin) {
     boolean playerWin = false;
     char winnerIs = ' ';
