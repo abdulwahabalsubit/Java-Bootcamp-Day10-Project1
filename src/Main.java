@@ -24,24 +24,20 @@ void main() {
     System.out.print("How many round you want play enter [1] or [3]: ");
     while (true) {
         round = input.nextInt();
-        if (round == 1 || round == 3)
-            break;
-        else
-            System.out.print("your input should be [1] or [3]: ");
+        if (round == 1 || round == 3) break;
+        else System.out.print("your input should be [1] or [3]: ");
     }
-    displayGameBoard(ticTacToeGame, iSize, jSize);
     for (int i = 0; i < round; i++) {
         while (gamefinsh) {
+            displayGameBoard(ticTacToeGame, iSize, jSize);
             if (human) {
                 while (true) {
                     System.out.print("select empty row: ");
                     indxRow = input.nextInt();
                     System.out.print("select empty column: ");
                     indxCol = input.nextInt();
-                    if ((indxRow >= 0 && indxRow <= 2) && (indxCol >= 0 && indxCol <= 2))
-                        break;
-                    else
-                        System.out.println("your input should be between [0] and [2]: ");
+                    if ((indxRow >= 0 && indxRow <= 2) && (indxCol >= 0 && indxCol <= 2)) break;
+                    else System.out.println("your input should be between [0] and [2]: ");
                 }
             } else {
                 indxRow = (int) (Math.random() * 3);
@@ -67,13 +63,13 @@ void main() {
             displayGameBoard(ticTacToeGame, iSize, jSize);
             gamefinsh = gameFinshed(ticTacToeGame, iSize, jSize);
             howWin = checkHowWin(ticTacToeGame, round, XWin, OWin);
-//        howWin = checkHowWin(ticTacToeGame, iSize, jSize);
             if (!gamefinsh || howWin) {
                 resetGame(ticTacToeGame, iSize, jSize);
                 human = true;
-                if (round == 3 )
+                if (round > 1) {
                     System.out.println("new round!!");
-                break;
+                    break;
+                }
             }
         }
     }
@@ -91,10 +87,8 @@ public void displayGameBoard(char ticTacToe[][], int iSize, int jSize) {
 }
 
 public boolean checkvalidPosition(char[][] ticTacToe, int indx1, int indx2) {
-    if (ticTacToe[indx1][indx2] == ' ')
-        return true;
-    else
-        return false;
+    if (ticTacToe[indx1][indx2] == ' ') return true;
+    else return false;
 }
 
 public boolean gameFinshed(char[][] ticTacToe, int iSize, int jSize) {
@@ -102,21 +96,21 @@ public boolean gameFinshed(char[][] ticTacToe, int iSize, int jSize) {
 
     for (int i = 0; i < iSize; i++) {
         for (int j = 0; j < jSize; j++) {
-            if (ticTacToe[i][j] == ' ')
+            if (ticTacToe[i][j] == ' ') {
                 availablePostion++;
+                break;
+            }
         }
+        if (availablePostion > 0)
+            break;
     }
-    if (availablePostion > 0)
-        return true;
-    else
-        return false;
+    if (availablePostion > 0) return true;
+    else return false;
 }
 
 public void selectPosition(boolean human, char ticTacToe[][], int indxRow, int indxCol) {
-    if (human)
-        ticTacToe[indxRow][indxCol] = 'X';
-    else
-        ticTacToe[indxRow][indxCol] = 'O';
+    if (human) ticTacToe[indxRow][indxCol] = 'X';
+    else ticTacToe[indxRow][indxCol] = 'O';
 }
 
 public boolean checkHowWinOld(char ticTacToe[][], int iSize, int jSize) {
@@ -181,7 +175,7 @@ public boolean checkHowWin(char ticTacToe[][], int round, int XWin, int OWin) {
         }
     }
 
-    if ((XWin > 1 || OWin > 1) && round > 2) {
+    if (round > 1 && (XWin >= 1 || OWin >= 1)) {
         System.out.println("X: " + XWin);
         System.out.println("O: " + OWin);
     }
